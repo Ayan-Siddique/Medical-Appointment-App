@@ -1,0 +1,19 @@
+{
+  "name": "medical-appointment-app",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Ayan-Siddique/Medical-Appointment-App.git"
+  },
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Ayan-Siddique/Medical-Appointment-App/issues"
+  },
+  "homepage": "https://github.com/Ayan-Siddique/Medical-Appointment-App#readme",
+  "description": ""
+}
